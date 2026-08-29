@@ -5,12 +5,19 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "beautifulsoup4>=4.15.0",
     "fastapi>=0.141.1",
+    "jq>=1.12.0",
     "langchain-community>=0.4.2",
     "langchain-core>=1.5.6",
+    "markdown>=3.10.3",
     "pydantic>=2.13.4",
     "pydantic-settings>=2.15.0",
+    "pypdf>=6.16.2",
+    "python-docx>=1.2.0",
     "python-magic>=0.4.27",
+    "python-pptx>=1.0.2",
+    "unstructured[docx,pptx]>=0.27.5",
     "uvicorn[standard]>=0.52.3",
 ]
 
