@@ -9,6 +9,7 @@ from .pptx_loader import PptxLoaderAdapter
 from .text_loader import TextLoaderAdapter
 from .xlsx_loader import XLSXLoaderAdapter
 from .xml_loader import XMLLoaderAdapter
+from .image_loader import ImageLoaderAdapter
 
 LOADER_REGISTRY: dict[str, BaseLoader] = {
     "application/pdf": PDFLoaderAdapter(),
@@ -30,6 +31,10 @@ LOADER_REGISTRY: dict[str, BaseLoader] = {
     "application/json": JSONLoaderAdapter(),
     "application/xml": XMLLoaderAdapter(),
     "text/xml": XMLLoaderAdapter(),
+    
+    "image/png": ImageLoaderAdapter(),
+    "image/jpeg": ImageLoaderAdapter(),
+    "image/avif": ImageLoaderAdapter(),
 }
 
 

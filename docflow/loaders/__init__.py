@@ -10,6 +10,7 @@ from .registry import LOADER_REGISTRY, get_loader
 from .text_loader import TextLoaderAdapter
 from .xlsx_loader import XLSXLoaderAdapter
 from .xml_loader import XMLLoaderAdapter
+from .image_loader import ImageLoaderAdapter
 
 __all__ = [
     "BaseLoader",
@@ -25,4 +26,5 @@ __all__ = [
     "XLSXLoaderAdapter",
     "XMLLoaderAdapter",
     "get_loader",
+    "ImageLoaderAdapter",
 ]
